@@ -1,0 +1,146 @@
+[
+  {
+    "run": {
+      "n": 40,
+      "elapsed_sec": 134.04722040700017,
+      "input_tokens": 36871,
+      "output_tokens": 7217,
+      "avg_latency": 3.3511254680749403,
+      "avg_attempts": 1.2,
+      "concurrency": 1,
+      "max_input_tokens": 832,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/speed_1.jsonl"
+    },
+    "metrics": {
+      "valid": 37,
+      "valid_rate": 0.925,
+      "errors_by_reason": {
+        "description: нужно 2–5 предложений": 2,
+        "pros: нужно 2–5 непустых строк в списке": 1,
+        "cons: нужно 1–3 непустых строк в списке": 1,
+        "tags: нужно 3–8 непустых строк в списке": 1,
+        "нужен чистый JSON": 1
+      },
+      "avg_description_length": 227.15384615384616,
+      "throughput": 0.29840230836976855,
+      "time_for_300_sec": 1005.3541530525014,
+      "cost_vllm_per_1000": 60.50742587815981
+    }
+  },
+  {
+    "run": {
+      "n": 40,
+      "elapsed_sec": 39.82984478299977,
+      "input_tokens": 36871,
+      "output_tokens": 7157,
+      "avg_latency": 3.8792761524499952,
+      "avg_attempts": 1.2,
+      "concurrency": 4,
+      "max_input_tokens": 832,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/speed_4.jsonl"
+    },
+    "metrics": {
+      "valid": 37,
+      "valid_rate": 0.925,
+      "errors_by_reason": {
+        "description: нужно 2–5 предложений": 2,
+        "pros: нужно 2–5 непустых строк в списке": 1,
+        "cons: нужно 1–3 непустых строк в списке": 1,
+        "tags: нужно 3–8 непустых строк в списке": 1,
+        "нужен чистый JSON": 1
+      },
+      "avg_description_length": 223.7948717948718,
+      "throughput": 1.0042720532286096,
+      "time_for_300_sec": 298.7238358724983,
+      "cost_vllm_per_1000": 17.978749381215177
+    }
+  },
+  {
+    "run": {
+      "n": 40,
+      "elapsed_sec": 18.873318864999874,
+      "input_tokens": 36871,
+      "output_tokens": 7212,
+      "avg_latency": 6.238466419924952,
+      "avg_attempts": 1.2,
+      "concurrency": 16,
+      "max_input_tokens": 832,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/speed_16.jsonl"
+    },
+    "metrics": {
+      "valid": 37,
+      "valid_rate": 0.925,
+      "errors_by_reason": {
+        "description: нужно 2–5 предложений": 2,
+        "pros: нужно 2–5 непустых строк в списке": 1,
+        "cons: нужно 1–3 непустых строк в списке": 1,
+        "tags: нужно 3–8 непустых строк в списке": 1,
+        "нужен чистый JSON": 1
+      },
+      "avg_description_length": 227.3846153846154,
+      "throughput": 2.1193940655651753,
+      "time_for_300_sec": 141.54989148749905,
+      "cost_vllm_per_1000": 8.519206432117999
+    }
+  },
+  {
+    "run": {
+      "n": 40,
+      "elapsed_sec": 14.183521051999833,
+      "input_tokens": 36871,
+      "output_tokens": 7239,
+      "avg_latency": 9.009940867724993,
+      "avg_attempts": 1.2,
+      "concurrency": 32,
+      "max_input_tokens": 832,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/speed_32.jsonl"
+    },
+    "metrics": {
+      "valid": 37,
+      "valid_rate": 0.925,
+      "errors_by_reason": {
+        "description: нужно 2–5 предложений": 2,
+        "pros: нужно 2–5 непустых строк в списке": 1,
+        "cons: нужно 1–3 непустых строк в списке": 1,
+        "tags: нужно 3–8 непустых строк в списке": 1,
+        "нужен чистый JSON": 1
+      },
+      "avg_description_length": 227.15384615384616,
+      "throughput": 2.8201741904109294,
+      "time_for_300_sec": 106.37640788999875,
+      "cost_vllm_per_1000": 6.402283808194369
+    }
+  }
+]

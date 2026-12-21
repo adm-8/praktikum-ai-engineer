@@ -1,0 +1,36 @@
+{
+  "run": {
+    "n": 40,
+    "elapsed_sec": 38.83024850399988,
+    "input_tokens": 36871,
+    "output_tokens": 7157,
+    "avg_latency": 3.7811161213999527,
+    "avg_attempts": 1.2,
+    "concurrency": 4,
+    "max_input_tokens": 832,
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "params": {
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "max_tokens": 350
+    },
+    "raw_file": "raw/dev.jsonl"
+  },
+  "metrics": {
+    "valid": 37,
+    "valid_rate": 0.925,
+    "errors_by_reason": {
+      "description: нужно 2–5 предложений": 2,
+      "pros: нужно 2–5 непустых строк в списке": 1,
+      "cons: нужно 1–3 непустых строк в списке": 1,
+      "tags: нужно 3–8 непустых строк в списке": 1,
+      "нужен чистый JSON": 1
+    },
+    "avg_description_length": 223.7948717948718,
+    "throughput": 1.030124749159914,
+    "time_for_300_sec": 291.2268637799991,
+    "cost_vllm_per_1000": 17.52754272749995
+  }
+}

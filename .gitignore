@@ -89,6 +89,7 @@ mlruns/
 lightning_logs/
 runs/
 outputs/
+!/01_LLM/01_6_1_Project/solution/outputs/
 
 # ===== Данные (крупные/локальные) =====
 data/raw/

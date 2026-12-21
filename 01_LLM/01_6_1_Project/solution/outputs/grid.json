@@ -1,0 +1,361 @@
+[
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 17.783474662000117,
+      "input_tokens": 15251,
+      "output_tokens": 3125,
+      "avg_latency": 3.3780847265000373,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/grid_1.jsonl"
+    },
+    "metrics": {
+      "valid": 14,
+      "valid_rate": 0.7,
+      "errors_by_reason": {
+        "pros: нужно 2–5 непустых строк в списке": 2,
+        "cons: нужно 1–3 непустых строк в списке": 2,
+        "tags: нужно 3–8 непустых строк в списке": 2,
+        "description: нужно 2–5 предложений": 5
+      },
+      "avg_description_length": 226.8,
+      "throughput": 1.1246396095323359,
+      "time_for_300_sec": 266.75211993000175,
+      "cost_vllm_per_1000": 16.054525736527882
+    }
+  },
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 18.488360320000083,
+      "input_tokens": 15251,
+      "output_tokens": 2979,
+      "avg_latency": 3.374056305599993,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/grid_2.jsonl"
+    },
+    "metrics": {
+      "valid": 15,
+      "valid_rate": 0.75,
+      "errors_by_reason": {
+        "pros: нужно 2–5 непустых строк в списке": 2,
+        "cons: нужно 1–3 непустых строк в списке": 2,
+        "tags: нужно 3–8 непустых строк в списке": 2,
+        "description: нужна строка 120–700 символов": 2,
+        "description: нужно 2–5 предложений": 3
+      },
+      "avg_description_length": 207.25,
+      "throughput": 1.0817616951333795,
+      "time_for_300_sec": 277.32540480000125,
+      "cost_vllm_per_1000": 16.690880844444518
+    }
+  },
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 18.309161311000025,
+      "input_tokens": 15251,
+      "output_tokens": 3163,
+      "avg_latency": 3.46828503739996,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/grid_3.jsonl"
+    },
+    "metrics": {
+      "valid": 13,
+      "valid_rate": 0.65,
+      "errors_by_reason": {
+        "description: нужно 2–5 предложений": 5,
+        "description: нужна строка 120–700 символов": 1,
+        "pros: нужно 2–5 непустых строк в списке": 2,
+        "cons: нужно 1–3 непустых строк в списке": 2,
+        "tags: нужно 3–8 непустых строк в списке": 2,
+        "нужен чистый JSON": 1
+      },
+      "avg_description_length": 226.47368421052633,
+      "throughput": 1.0923493250334808,
+      "time_for_300_sec": 274.6374196650004,
+      "cost_vllm_per_1000": 16.529103961319464
+    }
+  },
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 18.378013045999978,
+      "input_tokens": 15251,
+      "output_tokens": 3166,
+      "avg_latency": 3.43671277320002,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.3,
+        "top_p": 1.0,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/grid_4.jsonl"
+    },
+    "metrics": {
+      "valid": 14,
+      "valid_rate": 0.7,
+      "errors_by_reason": {
+        "description: нужна строка 120–700 символов": 1,
+        "description: нужно 2–5 предложений": 5,
+        "pros: нужно 2–5 непустых строк в списке": 2,
+        "cons: нужно 1–3 непустых строк в списке": 2,
+        "tags: нужно 3–8 непустых строк в списке": 2
+      },
+      "avg_description_length": 234.8,
+      "throughput": 1.0882569269017388,
+      "time_for_300_sec": 275.6701956899997,
+      "cost_vllm_per_1000": 16.59126177763887
+    }
+  },
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 16.137261110000054,
+      "input_tokens": 15251,
+      "output_tokens": 2776,
+      "avg_latency": 3.0533642768500386,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "top_k": 20,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/grid_5.jsonl"
+    },
+    "metrics": {
+      "valid": 12,
+      "valid_rate": 0.6,
+      "errors_by_reason": {
+        "description: нужно 2–5 предложений": 5,
+        "pros: нужно 2–5 непустых строк в списке": 3,
+        "cons: нужно 1–3 непустых строк в списке": 3,
+        "tags: нужно 3–8 непустых строк в списке": 3,
+        "description: нужна строка 120–700 символов": 3
+      },
+      "avg_description_length": 198.55,
+      "throughput": 1.2393676884614735,
+      "time_for_300_sec": 242.0589166500008,
+      "cost_vllm_per_1000": 14.568360724305604
+    }
+  },
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 18.737471041999925,
+      "input_tokens": 15251,
+      "output_tokens": 3193,
+      "avg_latency": 3.458849387949999,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "top_k": -1,
+        "repetition_penalty": 1.0,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/grid_6.jsonl"
+    },
+    "metrics": {
+      "valid": 15,
+      "valid_rate": 0.75,
+      "errors_by_reason": {
+        "description: нужна строка 120–700 символов": 2,
+        "description: нужно 2–5 предложений": 4,
+        "pros: нужно 2–5 непустых строк в списке": 2,
+        "cons: нужно 1–3 непустых строк в списке": 1,
+        "tags: нужно 3–8 непустых строк в списке": 1
+      },
+      "avg_description_length": 223.7,
+      "throughput": 1.0673799017578265,
+      "time_for_300_sec": 281.06206562999887,
+      "cost_vllm_per_1000": 16.915772468472152
+    }
+  },
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 18.688752727000065,
+      "input_tokens": 15251,
+      "output_tokens": 3042,
+      "avg_latency": 3.5198038384000254,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.1,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/grid_7.jsonl"
+    },
+    "metrics": {
+      "valid": 12,
+      "valid_rate": 0.6,
+      "errors_by_reason": {
+        "pros: нужно 2–5 непустых строк в списке": 3,
+        "cons: нужно 1–3 непустых строк в списке": 3,
+        "tags: нужно 3–8 непустых строк в списке": 3,
+        "нужен чистый JSON": 5,
+        "description: нужно 2–5 предложений": 1
+      },
+      "avg_description_length": 233.86666666666667,
+      "throughput": 1.0701623747798614,
+      "time_for_300_sec": 280.33129090500097,
+      "cost_vllm_per_1000": 16.871790656319504
+    }
+  },
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 18.291367808999894,
+      "input_tokens": 15251,
+      "output_tokens": 2925,
+      "avg_latency": 3.40947042905002,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.2,
+        "max_tokens": 350
+      },
+      "raw_file": "raw/grid_8.jsonl"
+    },
+    "metrics": {
+      "valid": 2,
+      "valid_rate": 0.1,
+      "errors_by_reason": {
+        "нужен чистый JSON": 15,
+        "tags: нужно 3–8 непустых строк в списке": 3,
+        "cons: нужно 1–3 непустых строк в списке": 1
+      },
+      "avg_description_length": 201,
+      "throughput": 1.0934119421161828,
+      "time_for_300_sec": 274.3705171349984,
+      "cost_vllm_per_1000": 16.513040383124906
+    }
+  },
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 17.597724798999934,
+      "input_tokens": 15251,
+      "output_tokens": 3089,
+      "avg_latency": 3.3901930977000347,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 250
+      },
+      "raw_file": "raw/grid_9.jsonl"
+    },
+    "metrics": {
+      "valid": 14,
+      "valid_rate": 0.7,
+      "errors_by_reason": {
+        "pros: нужно 2–5 непустых строк в списке": 2,
+        "cons: нужно 1–3 непустых строк в списке": 2,
+        "tags: нужно 3–8 непустых строк в списке": 2,
+        "description: нужно 2–5 предложений": 2,
+        "description: нужна строка 120–700 символов": 2,
+        "нужен чистый JSON": 1
+      },
+      "avg_description_length": 219.73684210526315,
+      "throughput": 1.1365105562473954,
+      "time_for_300_sec": 263.965871984999,
+      "cost_vllm_per_1000": 15.886834887986055
+    }
+  },
+  {
+    "run": {
+      "n": 20,
+      "elapsed_sec": 18.946570607000012,
+      "input_tokens": 15251,
+      "output_tokens": 3225,
+      "avg_latency": 3.529449492750018,
+      "avg_attempts": 1,
+      "concurrency": 4,
+      "max_input_tokens": 798,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": {
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "top_k": 50,
+        "repetition_penalty": 1.0,
+        "max_tokens": 500
+      },
+      "raw_file": "raw/grid_10.jsonl"
+    },
+    "metrics": {
+      "valid": 14,
+      "valid_rate": 0.7,
+      "errors_by_reason": {
+        "description: нужно 2–5 предложений": 5,
+        "pros: нужно 2–5 непустых строк в списке": 2,
+        "cons: нужно 1–3 непустых строк в списке": 2,
+        "tags: нужно 3–8 непустых строк в списке": 2,
+        "description: нужна строка 120–700 символов": 2
+      },
+      "avg_description_length": 220.95,
+      "throughput": 1.0556000035494966,
+      "time_for_300_sec": 284.1985591050002,
+      "cost_vllm_per_1000": 17.104542909097237
+    }
+  }
+]

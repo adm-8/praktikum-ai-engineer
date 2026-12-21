@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-20T09:24:20.341709+00:00",
+  "gpu": "Tesla T4",
+  "cuda": "12.4",
+  "python": "3.10.12",
+  "server": [
+    "--model",
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8000",
+    "--dtype",
+    "half",
+    "--max-model-len",
+    "4096",
+    "--gpu-memory-utilization",
+    "0.9",
+    "--enforce-eager"
+  ],
+  "versions": {
+    "torch": "2.5.1",
+    "vllm": "0.6.6",
+    "openai": "1.59.9",
+    "transformers": "4.47.1"
+  },
+  "files": {
+    "dev.jsonl": "a50eee1e7fd73be407242b8d9a73ea610b4080d45fa8a31e7e41f02ceec1fc3e",
+    "benchmark.jsonl": "d90c690f57eeea0c0e32a89adca6aac302bd7130cf82c7a95131e56b20a52929",
+    "run_batch.py": "ddc043de91adc245f69a7ae1d14734eab1020bc3debb3503d261eaa12cb821ab",
+    "check_metrics.py": "b4a0a0c2ac8f8a6e8f2e0c53d8d3ba1e6ddef16c70bb93207bebfc0e8df9bd70"
+  }
+}

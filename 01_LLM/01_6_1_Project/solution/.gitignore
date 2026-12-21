@@ -1,0 +1,35 @@
+# Окружения и кеши Python
+.venv
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Локальные настройки и ключи
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# macOS и редакторы
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Кеши и веса моделей
+.cache/
+*.safetensors
+*.gguf
+pytorch_model*.bin
+
+# Временные файлы запусков. Итоговые данные и outputs/raw/ остаются в Git.
+*.log
+*.tmp
+/outputs-history/
+/outputs/*_raw_*.jsonl
+/outputs/api_incomplete.json

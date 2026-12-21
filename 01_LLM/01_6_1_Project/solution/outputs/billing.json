@@ -1,0 +1,26 @@
+{
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "usage_costs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "total_usd": 0.0
+}
